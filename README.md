@@ -14,7 +14,8 @@ JavaScript service worker as a server for your webpage/web application, living i
 ### browser-server examples
 
 1. [Calculator](https://eklem.github.io/browser-server-examples/examples/01-calculator/)
-2. [Search engine](https://eklem.github.io/browser-server-examples/examples/02-search-engine/)
+2. [Blog](https://eklem.github.io/browser-server-examples/examples/02-blog/)
+3. [Search engine](https://eklem.github.io/browser-server-examples/examples/03-search-engine/)
 
 ## Files and their function
 
